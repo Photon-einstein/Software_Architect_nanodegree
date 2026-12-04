@@ -40,3 +40,7 @@ You can create this diagram using any tool you prefer, such as draw.io (or anoth
 [Flowcharts - Basic Syntax](https://mermaid.js.org/syntax/flowchart.html?utm_source=chatgpt.com)
 
 [Architecture Diagrams Documentation](https://mermaid.js.org/syntax/architecture.html)
+
+db:L -- R:server
+disk1:T -- B:server
+disk2:T -- B:db
